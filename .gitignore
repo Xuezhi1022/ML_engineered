@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Data and model artifacts
+data/
+datasets/
+model_regression/
+results/
+*.pkl
+*.csv
+*.xlsx
+
+# OS
+Thumbs.db
+.DS_Store
